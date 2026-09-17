@@ -107,6 +107,14 @@
   max-width: 900px;
 }
 
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
 .btn-book-now {
   background-color: #115020;
   color: white;
@@ -124,6 +132,26 @@
 
 .btn-book-now:hover {
   background-color: #0d3d18;
+  transform: scale(1.05);
+}
+
+.btn-view-gallery {
+  background-color: transparent;
+  color: white;
+  font-family: 'Anek Telugu', sans-serif;
+  font-size: 32px;
+  line-height: 1;
+  padding: 18px 46px 12px;
+  border-radius: 200px;
+  border: 2px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-view-gallery:hover {
+  background-color: rgba(255, 255, 255, 0.1);
   transform: scale(1.05);
 }
 
@@ -218,9 +246,19 @@
     margin-bottom: 12px;
   }
   
+  .hero-buttons {
+    gap: 12px;
+  }
+
   .btn-book-now {
     font-size: 20px;
     padding: 12px 32px;
+    white-space: nowrap;
+  }
+  
+  .btn-view-gallery {
+    font-size: 20px;
+    padding: 10px 30px;
     white-space: nowrap;
   }
   

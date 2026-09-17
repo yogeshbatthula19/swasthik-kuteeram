@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import './HeroSection.css';
 
 const HeroSection = ({ onOpenBooking }) => {
@@ -55,17 +56,30 @@ const HeroSection = ({ onOpenBooking }) => {
           >
             Experience the Charm of Manduva Living
           </motion.h1>
-          <motion.button 
-            className="btn-book-now"
-            onClick={onOpenBooking}
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, delay: 0.8, ease: "easeOut" }}
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
+          <motion.div
+            className="hero-buttons"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.8, ease: "easeOut" }}
           >
-            Book Now
-          </motion.button>
+            <motion.button 
+              className="btn-book-now"
+              onClick={onOpenBooking}
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              Book Now
+            </motion.button>
+            <Link to="/gallery">
+              <motion.button 
+                className="btn-view-gallery"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                View Gallery
+              </motion.button>
+            </Link>
+          </motion.div>
         </div>
         
         <motion.div 
