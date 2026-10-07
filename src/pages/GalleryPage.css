@@ -21,6 +21,36 @@
   font-size: 18px;
 }
 
+.gallery-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+  padding: 0 20px;
+}
+
+.gallery-tab {
+  background-color: transparent;
+  color: #115020;
+  border: 2px solid #115020;
+  border-radius: 200px;
+  padding: 10px 24px;
+  font-family: 'Anek Telugu', sans-serif;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gallery-tab:hover {
+  background-color: rgba(17, 80, 32, 0.1);
+}
+
+.gallery-tab.active {
+  background-color: #115020;
+  color: white;
+}
+
 .gallery-page-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
