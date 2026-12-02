@@ -274,3 +274,16 @@
     height: 50px;
   }
 }
+
+/* Laptop/desktop: keep the white thoranam small (same look as mobile)
+   by tiling it at a fixed height instead of stretching to full width. */
+@media (min-width: 769px) {
+  .hero-top-border {
+    height: 26px;
+    background: url('/assets/hero-border-top.svg') repeat-x top left;
+    background-size: auto 100%;
+  }
+  .hero-top-border .hero-border-image {
+    display: none;
+  }
+}
